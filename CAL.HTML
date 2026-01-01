@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar</title>
+  <link rel="stylesheet" href="Cal.css">
+</head>
+<body>
+  <div class="container">
+    <h3>Enter The Year : <input type="number" id="yearInput" min="1900" max="2100" /></h3>
+    <h3>Enter The Month : <input type="number" id="monthInput" min="1" max="12" /></h3>
+    <button onclick="generateCalendar()">Submit</button>
+    <button onclick="clearCalendar()">Clear</button>
+
+    <div id="calendarSection" style="display:none;">
+      <h3>All Dates</h3>
+      <div id="calendarGrid" class="calendar-grid"></div>
+
+      <h3>Select The Date</h3>
+      <select id="dateDropdown" onchange="selectFromDropdown(this.value)"></select>
+    </div>
+  </div>
+  <script src="Cal.js"></script>
+</body>
+</html>
